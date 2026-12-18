@@ -31,7 +31,6 @@
   "schema:image": {
     "@id": "@base:/tim-oconnor-interview.png"
   },
-  "schema:creator": "Tim O’Connor",
   "schema:contributor": "Audrey Russek",
   "schema:contentLocation": "San Diego, California",
   "schema:datePublished": {
