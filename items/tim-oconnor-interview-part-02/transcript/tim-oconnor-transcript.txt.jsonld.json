@@ -10,15 +10,11 @@
   },
   "@id": "",
   "@type": [
-    "schema:VideoObject",
     "schema:MediaObject",
     "schema:CreativeWork"
   ],
-  "schema:name": "Interview with Tim O’Connor, Part 2",
-  "ebucore:filename": "tim-oconnor-interview-part-02.mp4",
-  "ebucore:hasMimeType": "video/mp4",
-  "schema:position": "2",
-  "schema:caption": {
-    "@id": "@base:../../captions/tim-oconnor-interview-part-02.vtt"
-  }
+  "schema:name": "Part 2 transcript (English)",
+  "ebucore:filename": "tim-oconnor-transcript.txt",
+  "ebucore:hasMimeType": "text/plain",
+  "schema:inLanguage": "en"
 }
