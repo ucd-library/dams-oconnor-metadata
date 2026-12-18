@@ -1,0 +1,22 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://www.w3.org/ns/auth/acl#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:ImageObject",
+    "schema:MediaObject",
+    "schema:CreativeWork"
+  ],
+  "schema:name": "Collection hero image",
+  "ebucore:filename": "tim-oconnor-hero.png",
+  "ebucore:hasMimeType": "image/png",
+  "schema:alternativeHeadline": "Tim O’Connor smiles in glasses, a dark jacket, and a white shirt in a bright atrium.",
+  "schema:position": "1"
+}

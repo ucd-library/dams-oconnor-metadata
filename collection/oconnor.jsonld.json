@@ -1,0 +1,44 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://www.w3.org/ns/auth/acl#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Collection"
+  ],
+  "schema:name": "Interview with Tim O’Connor",
+  "schema:description": "Timothy O’Connor, a leader in the specialty coffee movement, founded Pacific Espresso in 1980. The Santa Cruz-based company specialized in equipment sales and training for coffee beverage development.\n\nO’Connor spent his childhood in Sacramento, California, before attending the University of the Pacific in Stockton, California, where he earned his B.A. and teaching certification. Friends sparked his career in coffee when they asked him to help fix an espresso machine at a cafe in Santa Cruz. This work led O’Connor into specializing in espresso equipment and brand development. During his tenure as president of Pacific Espresso, O’Connor launched Tazzina, his roasted coffee line, and introduced illycaffè to California’s central coast in 1983. He created Puro Caff (1986), a certified espresso machine cleaner, the same year he entered into a partnership with La Marzocco. In 1994, O’Connor and partners purchased La Marzocco for sales to the U.S. market.\n\nO’Connor served as president of the Specialty Coffee Association of America (SCAA) from 2011-2012 and as vice president on the Coffee Kids Board of Directors. His industry contributions also include service as executive council member of the Coffee Technicians Guild.",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:inLanguage": "en",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1047055"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866301"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866361"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/tim-oconnor-hero.png"
+  },
+  "ucdlib:hasLabel": {
+    "@id": "@base:/labels"
+  },
+  "schema:identifier": [
+    "O-043",
+    "ark:/87293/d32b8vp39"
+  ],
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "@id": "",
+    "@context": {
+      "ucdlib": "http://digital.ucdavis.edu/schema#"
+    },
+    "@type": [
+      "ucdlib:LabelService",
+      "ucdlib:Service"
+    ]
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1047055",
+    "http://schema.org/name": "Oral history"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/00866301",
+    "http://schema.org/name": "Coffee"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/00866361",
+    "http://schema.org/name": "Coffee industry"
+  }
+]
